@@ -1,7 +1,9 @@
 <p>
 <picture>
-  <source media="(max-width: 700px)" srcset="assets/profile/hero-mobile.svg">
-  <img src="assets/profile/hero.svg" width="100%" alt="Akash Lodhi, full-stack developer building real-time apps and data tools">
+  <source media="(max-width: 700px) and (prefers-color-scheme: dark)" srcset="assets/motion/hero-mobile-night.svg">
+  <source media="(max-width: 700px)" srcset="assets/motion/hero-mobile-day.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/motion/hero-night.svg">
+  <img src="assets/motion/hero-day.svg" width="100%" alt="Akash Lodhi · Full-stack developer building real-time apps and data tools">
 </picture>
 </p>
 
@@ -13,23 +15,47 @@ I’m **Akash Lodhi**, a full-stack developer based in **Bhopal, India**. I use 
   <a href="https://github.com/Akashlodhi928"><img src="assets/profile/github.svg" width="23" align="absmiddle" alt=""> GitHub</a>
 </p>
 
+<p>
+  <sub>View animations in &nbsp; <a href="https://github.com/Akashlodhi928/Akashlodhi928/blob/main/themes/day.md">☀ Light mode</a> &nbsp; / &nbsp; <a href="https://github.com/Akashlodhi928/Akashlodhi928/blob/main/themes/night.md">☾ Dark mode</a></sub>
+</p>
+
 ## <img src="assets/profile/section-projects.svg" width="26" align="absmiddle" alt=""> Selected work
 
-| Project | What I built |
+### SnapCart in motion
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/motion/route-night.svg">
+  <img src="assets/motion/route-day.svg" width="100%" alt="SnapCart in motion. A delivery rider takes a grocery order from the shop to a customer’s home.">
+</picture>
+
+**[SnapCart](https://github.com/Akashlodhi928/front-to-back-snapcart)** lets customers track a grocery delivery on a map, chat with the rider and confirm delivery with a one-time code.
+
+<sub>Next.js · TypeScript · MongoDB · Socket.IO · Leaflet &nbsp; / &nbsp; <a href="https://github.com/Akashlodhi928/socket-snapcart">Socket server</a></sub>
+
+> **Follow one location update through the code**
+>
+> The [location tracker](https://github.com/Akashlodhi928/front-to-back-snapcart/blob/main/src/components/GeoUpdater.tsx) filters out unrealistic GPS jumps. The [Socket.IO server](https://github.com/Akashlodhi928/socket-snapcart/blob/main/index.js) relays the coordinates, and the [map component](https://github.com/Akashlodhi928/front-to-back-snapcart/blob/main/src/components/LiveMap.tsx) shows the route, distance and estimated arrival time.
+
+| More projects | What I built |
 | :--- | :--- |
-| **[SnapCart](https://github.com/Akashlodhi928/front-to-back-snapcart)**<br>[Socket server](https://github.com/Akashlodhi928/socket-snapcart) | A grocery delivery app where customers track a rider on a map, chat about an order and confirm delivery with a one-time code.<br><sub>Next.js · TypeScript · MongoDB · Socket.IO · Leaflet</sub> |
 | **[Attendance](https://github.com/Akashlodhi928/Attendance)** | Employees check in with a photo and location. Managers see updates as they happen and can review hours by day.<br><sub>React · Express · MongoDB · Socket.IO · Recharts</sub> |
 | **[QuickStay](https://github.com/Akashlodhi928/QuickStay)** | Hosts publish rental listings with photos. Guests choose dates, book a stay and review their bookings.<br><sub>React · Node.js · Express · MongoDB · Cloudinary</sub> |
 | **[RealTime Chat](https://github.com/Akashlodhi928/RealTime-ChatApp)** | One-to-one messaging with online status, image attachments and conversation history.<br><sub>React · Redux Toolkit · Node.js · Socket.IO · MongoDB</sub> |
 | **[Video Cutter](https://video-cut-eight.vercel.app/)**<br><sub>Live demo</sub> | Split a video into timed clips, change the aspect ratio for Reels or Shorts and download a ZIP. The video stays in the browser.<br><sub>React · FFmpeg.wasm · JSZip</sub> |
 
-> **Inside SnapCart · How does a rider’s location reach the map?**
->
-> The [location tracker](https://github.com/Akashlodhi928/front-to-back-snapcart/blob/main/src/components/GeoUpdater.tsx) filters out GPS jumps that imply unrealistic speeds. The [Socket.IO server](https://github.com/Akashlodhi928/socket-snapcart/blob/main/index.js) relays the coordinates, and the [map component](https://github.com/Akashlodhi928/front-to-back-snapcart/blob/main/src/components/LiveMap.tsx) shows the route, distance and estimated arrival time.
-
 [Browse all repositories](https://github.com/Akashlodhi928?tab=repositories) &nbsp; · &nbsp; [Portfolio source](https://github.com/Akashlodhi928/Akash-portfolio)
 
 ## <img src="assets/profile/section-stack.svg" width="26" align="absmiddle" alt=""> Technology stack
+
+<picture>
+  <source media="(max-width: 700px) and (prefers-color-scheme: dark)" srcset="assets/motion/stack-mobile-night.svg">
+  <source media="(max-width: 700px)" srcset="assets/motion/stack-mobile-day.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/motion/stack-night.svg">
+  <img src="assets/motion/stack-day.svg" width="100%" alt="My technology stack. Languages, frontend, backend, databases, data analytics and developer tools. Expand the list below for details.">
+</picture>
+
+<details>
+  <summary>Explore the full stack by category</summary>
 
 <table>
   <tr>
@@ -58,11 +84,15 @@ I’m **Akash Lodhi**, a full-stack developer based in **Bhopal, India**. I use 
   </tr>
 </table>
 
+</details>
+
 ## <img src="assets/profile/section-activity.svg" width="26" align="absmiddle" alt=""> GitHub activity
 
 <picture>
-  <source media="(max-width: 700px)" srcset="https://raw.githubusercontent.com/Akashlodhi928/Akashlodhi928/output/activity-mobile.svg">
-  <img src="https://raw.githubusercontent.com/Akashlodhi928/Akashlodhi928/output/activity.svg" width="100%" alt="Public repositories, total contributions, current and best streaks, monthly activity, top languages and daily contribution calendar for the past year">
+  <source media="(max-width: 700px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akashlodhi928/Akashlodhi928/output/activity-mobile.svg">
+  <source media="(max-width: 700px)" srcset="https://raw.githubusercontent.com/Akashlodhi928/Akashlodhi928/output/activity-mobile-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akashlodhi928/Akashlodhi928/output/activity.svg">
+  <img src="https://raw.githubusercontent.com/Akashlodhi928/Akashlodhi928/output/activity-light.svg" width="100%" alt="GitHub activity over the past year. Public repositories, contributions, streaks, most-used languages, busiest day and contribution calendar.">
 </picture>
 
 <sub>Updated daily with <a href="https://github.com/Akashlodhi928/Akashlodhi928/actions/workflows/snake.yml">GitHub Actions</a>. Streaks cover the year shown. Language counts use the primary language of each public, non-fork repository.</sub>
@@ -79,12 +109,14 @@ I’m **Akash Lodhi**, a full-stack developer based in **Bhopal, India**. I use 
 
 **My goal** is to bring full-stack development and analytics together. I want to build dashboards that help a manager spot a missed check-in today and understand staffing patterns over a month.
 
-<img src="assets/profile/divider.svg" width="100%" alt="">
-
 <p align="center">
-  <em>“If the rider moves, the pin should move. Nobody should have to press refresh.”</em><br>
-  <img src="assets/profile/signature.svg" width="165" alt="Akash Lodhi">
+  <em>“If the rider moves, the pin should move. Nobody should have to press refresh.”</em>
 </p>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/motion/bhopal-night.svg">
+  <img src="assets/motion/bhopal-day.svg" width="100%" alt="Akash Lodhi · Sailboat on a lake inspired by Bhopal, India">
+</picture>
 
 <p align="center">
   <a href="mailto:akashlodhi928@gmail.com">akashlodhi928@gmail.com</a>
