@@ -1,4 +1,4 @@
-"""Render the public profile dashboard. Run with gh authenticated, writes both sizes to dist/."""
+"""Render the public profile dashboard. Run with gh authenticated, writes both sizes and themes to dist/."""
 import json
 import subprocess
 from collections import Counter
@@ -52,7 +52,7 @@ def streaks(counts):
     return current, best
 
 
-def render(days, repos, compact=False):
+def render(days, repos, compact=False, light=False):
     start, end = min(days), max(days)
     current, best = streaks(days.values())
     languages = Counter(r["primaryLanguage"]["name"] for r in repos
@@ -61,23 +61,36 @@ def render(days, repos, compact=False):
     for day, count in days.items():
         monthly[day.replace(day=1)] += count
 
-    ink, muted, mint, orange = "#f6f4e9", "#adbfcb", "#6ae1c7", "#ffae73"
-    colors = ["#213749", "#39796f", "#48aa98", mint, orange]
+    if light:
+        bg, ink, muted = "#f0f8f8", "#102746", "#405772"
+        mint, orange, blue = "#007b76", "#c55020", "#4565c7"
+        colors = ["#d7e7eb", "#94d8cb", "#3cb4a0", mint, orange]
+    else:
+        bg, ink, muted = "#101b39", "#fff6e5", "#b7cbe3"
+        mint, orange, blue = "#62e8d3", "#ffb473", "#a897ff"
+        colors = ["#223555", "#39796f", "#48aa98", mint, orange]
     width, height = (624, 950) if compact else (1120, 608)
     right = width - 44
     out = [f'<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}" '
            f'viewBox="0 0 {width} {height}" role="img">',
            f'<title>{sum(days.values())} contributions from {start} to {end}. '
            f'{len(repos)} public repositories. Streaks in days, current {current}, best {best}.</title>',
-           f'<rect width="{width}" height="{height}" rx="24" fill="#102134"/>',
+           f'<rect width="{width}" height="{height}" rx="24" fill="{bg}"/>',
+           '<style>@media (prefers-reduced-motion: no-preference) {'
+           '.bar {animation: rise 1s ease-out both; transform-box: fill-box; transform-origin: center bottom}'
+           '@keyframes rise {from {transform: scaleY(.05)}to {transform: scaleY(1)}}'
+           '.peak {animation: pulse 3s ease-out infinite; transform-box: fill-box; transform-origin:center}'
+           '@keyframes pulse {0% {opacity:.95; transform:scale(1)} 80%,100% {opacity:0; transform:scale(2.1)}}'
+           '}</style>',
            '<g font-family="Arial,Helvetica,sans-serif">']
 
     def label(x, y, value, size=21, color=muted, weight=400, anchor="start"):
         out.append(f'<text x="{x}" y="{y}" font-size="{size}" font-weight="{weight}" '
                    f'text-anchor="{anchor}" fill="{color}">{escape(str(value))}</text>')
 
-    def rect(x, y, w, h, color, radius=0):
-        out.append(f'<rect x="{x}" y="{y}" width="{w}" height="{h}" rx="{radius}" fill="{color}"/>')
+    def rect(x, y, w, h, color, radius=0, css=""):
+        attr = f' class="{css}"' if css else ""
+        out.append(f'<rect{attr} x="{x}" y="{y}" width="{w}" height="{h}" rx="{radius}" fill="{color}"/>')
 
     for i, (value, caption) in enumerate([
         (len(repos), "Public repos"), (sum(days.values()), "Contributions"),
@@ -99,7 +112,7 @@ def render(days, repos, compact=False):
     for index, (month, count) in enumerate(monthly.items()):
         x = round(44 + (index + 0.5) * step)
         bar_height = max(4, round(73 * count / maximum))
-        rect(x - 13, 297 + dy - bar_height, 26, bar_height, mint if count else colors[1], 3)
+        rect(x - 13, 297 + dy - bar_height, 26, bar_height, mint if count else colors[1], 3, "bar")
         if count:
             label(x, 288 + dy - bar_height, count, 19, ink, 600, "middle")
         label(x, 324 + dy, month.strftime("%b"), 17, muted, 400, "middle")
@@ -117,7 +130,7 @@ def render(days, repos, compact=False):
         label(right, y, count, 20, ink, 600, "end")
         rect(left, y + 9, right - left, 8, colors[0], 4)
         bar = max(1, round((right - left) * count / total))
-        rect(left, y + 9, bar, 8, [orange, mint, "#91b9ff"][i], 4)
+        rect(left, y + 9, bar, 8, [orange, mint, blue][i], 4)
 
     baseline = 735 if compact else 391
     rect(44, baseline - 41, right - 44, 2, colors[0])
@@ -139,7 +152,12 @@ def render(days, repos, compact=False):
             out.append(f'<path fill="{color}" d="{"".join(path)}"/>')
     peak = max(days, key=days.get)
     if days[peak]:
-        label(44, height - 31, f"Peak  ·  {peak:%d %b}  ·  {days[peak]:,} contributions", 20, orange, 600)
+        col, row = divmod((peak - sunday).days, 7)
+        x = round(origin + col * pitch) + side / 2
+        y = baseline + 30 + row * 17
+        out.append(f'<circle class="peak" cx="{x}" cy="{y}" r="8" fill="none" stroke="{orange}" stroke-width="2"/>')
+        unit = "contribution" if days[peak] == 1 else "contributions"
+        label(44, height - 31, f"Peak  ·  {peak:%d %b}  ·  {days[peak]:,} {unit}", 20, orange, 600)
     label(right - 196, height - 31, "Less", 17)
     for i, color in enumerate(colors):
         rect(right - 148 + i * 20, height - 45, 15, 15, color, 3)
@@ -152,5 +170,7 @@ if __name__ == "__main__":
     data = public_data()
     directory = Path("dist")
     directory.mkdir(exist_ok=True)
-    for compact, name in [(False, "activity.svg"), (True, "activity-mobile.svg")]:
-        (directory / name).write_text(render(*data, compact=compact), encoding="utf-8")
+    for compact, size in [(False, ""), (True, "-mobile")]:
+        for light, theme in [(False, ""), (True, "-light")]:
+            path = directory / f"activity{size}{theme}.svg"
+            path.write_text(render(*data, compact=compact, light=light), encoding="utf-8")
