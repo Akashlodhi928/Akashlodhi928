@@ -1,4 +1,4 @@
-name: Generate Contribution Snake
+name: Update profile dashboard and contribution snake
 
 on:
   schedule:
@@ -18,6 +18,10 @@ jobs:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
         with:
           persist-credentials: false
+
+      # Create the shared directory as the runner before the container writes to it.
+      - name: Prepare graphics directory
+        run: mkdir -p dist
 
       - name: Generate snake animation SVGs
         uses: Platane/snk@v3
