@@ -36,7 +36,7 @@ jobs:
       - name: Render the public contribution dashboard
         env:
           GH_TOKEN: ${{ github.token }}
-        run: python3 scripts/activity.py > dist/activity.svg
+        run: python3 scripts/activity.py
 
       - name: Publish profile graphics to the "output" branch
         uses: crazy-max/ghaction-github-pages@v4
