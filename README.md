@@ -1,201 +1,91 @@
-<div align="center">
-
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/banner.svg?v=1">
-  <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg?v=1">
-  <img src="assets/banner.svg?v=1" alt="Akash Lodhi banner" width="100%">
+  <source media="(max-width: 700px)" srcset="assets/profile/hero-mobile.svg">
+  <img src="assets/profile/hero.svg" width="100%" alt="Akash Lodhi, full-stack developer building real-time apps and data tools">
 </picture>
 
-<br>
+I’m **Akash Lodhi**, a full-stack developer based in **Bhopal, India**. I build with React, Next.js and Node.js. My favourite problems involve keeping two screens in sync, whether it’s a rider and a customer or an employee and a manager.
 
-<img src="assets/lanyard.svg?v=1" alt="Akash Lodhi ID badge" width="260">
+<p>
+  <a href="mailto:akashlodhi928@gmail.com"><img src="assets/profile/gmail.svg" width="23" align="center" alt=""> Email</a> &nbsp; &nbsp;
+  <a href="https://linkedin.com/in/akash-lodhi-dev"><img src="assets/profile/linkedin.svg" width="23" align="center" alt=""> LinkedIn</a> &nbsp; &nbsp;
+  <a href="https://github.com/Akashlodhi928"><img src="assets/profile/github.svg" width="23" align="center" alt=""> GitHub</a>
+</p>
 
-<br><br>
+## <img src="assets/profile/section-projects.svg" width="28" align="center" alt=""> Selected work
 
-<a href="mailto:akashlodhi928@gmail.com">
-  <img src="https://img.shields.io/badge/Gmail-akashlodhi928%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail">
-</a>
-<a href="https://github.com/Akashlodhi928">
-  <img src="https://img.shields.io/badge/GitHub-Akashlodhi928-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
-</a>
+| Project | What I built |
+| :--- | :--- |
+| **[SnapCart](https://github.com/Akashlodhi928/front-to-back-snapcart)**<br>[Socket server](https://github.com/Akashlodhi928/socket-snapcart) | A grocery delivery app where customers track a rider on a map, chat about an order and confirm delivery with a one-time code.<br><sub>Next.js · TypeScript · MongoDB · Socket.IO · Leaflet</sub> |
+| **[Attendance](https://github.com/Akashlodhi928/Attendance)** | Employees check in with a photo and location. Managers see updates as they happen and can review hours by day.<br><sub>React · Express · MongoDB · Socket.IO · Recharts</sub> |
+| **[QuickStay](https://github.com/Akashlodhi928/QuickStay)** | Hosts publish rental listings with photos. Guests choose dates, book a stay and review their bookings.<br><sub>React · Node.js · Express · MongoDB · Cloudinary</sub> |
+| **[RealTime Chat](https://github.com/Akashlodhi928/RealTime-ChatApp)** | One-to-one messaging with online status, image attachments and conversation history.<br><sub>React · Redux Toolkit · Node.js · Socket.IO · MongoDB</sub> |
+| **[Video Cutter](https://video-cut-eight.vercel.app/)**<br><sub>Live demo</sub> | Split a video into timed clips, change the aspect ratio for Reels or Shorts and download a ZIP. The video stays in the browser.<br><sub>React · FFmpeg.wasm · JSZip</sub> |
 
-<img src="https://komarev.com/ghpvc/?username=Akashlodhi928&style=for-the-badge&color=d6249f&label=PROFILE+VIEWS" alt="Profile views">
+> **Inside SnapCart · How does a rider’s location reach the map?**
+>
+> The [location tracker](https://github.com/Akashlodhi928/front-to-back-snapcart/blob/main/src/components/GeoUpdater.tsx) filters out GPS jumps that imply unrealistic speeds. The [Socket.IO server](https://github.com/Akashlodhi928/socket-snapcart/blob/main/index.js) relays the coordinates, and the [map component](https://github.com/Akashlodhi928/front-to-back-snapcart/blob/main/src/components/LiveMap.tsx) shows the route, distance and estimated arrival time.
 
-</div>
+[Browse all repositories](https://github.com/Akashlodhi928?tab=repositories) &nbsp; · &nbsp; [Portfolio source](https://github.com/Akashlodhi928/Akash-portfolio)
 
-<br>
-
-## 🧑‍💻 About Me
-
-- 🚀 MERN Stack Developer who loves turning ideas into fast, scalable web apps
-- 🌱 Currently deepening my skills in Next.js, system design & real-time applications
-- 💬 Ask me about React, Node.js, Express, MongoDB, or REST API design
-- ⚡ Fun fact: my daily loop is `code()` → `debug()` → `ship()` → `repeat()`
-
-<br>
-
-## 🛠️ Tech Stack
-
-<div align="center">
-
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Express](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
-![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
-![DRF](https://img.shields.io/badge/Django%20REST-ff1709?style=for-the-badge&logo=django&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
-![Redux](https://img.shields.io/badge/Redux_Toolkit-764ABC?style=for-the-badge&logo=redux&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![Socket.IO](https://img.shields.io/badge/Socket.IO-black?style=for-the-badge&logo=socket.io&logoColor=white)
-![JWT](https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=jsonwebtokens&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![VSCode](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-![Cloudinary](https://img.shields.io/badge/Cloudinary-3448C5?style=for-the-badge&logo=cloudinary&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
-![Render](https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-
-</div>
-
-<br>
-
-## 📊 GitHub Stats
-
-<div align="center">
-<table>
-<tr>
-<td>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/stats.svg?v=1">
-  <source media="(prefers-color-scheme: light)" srcset="assets/stats-light.svg?v=1">
-  <img src="assets/stats.svg?v=1" alt="GitHub Stats" width="100%">
-</picture>
-</td>
-<td>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/langs.svg?v=1">
-  <source media="(prefers-color-scheme: light)" srcset="assets/langs-light.svg?v=1">
-  <img src="assets/langs.svg?v=1" alt="Most Used Languages" width="100%">
-</picture>
-</td>
-</tr>
-</table>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/trophies.svg?v=1">
-  <source media="(prefers-color-scheme: light)" srcset="assets/trophies-light.svg?v=1">
-  <img src="assets/trophies.svg?v=1" alt="GitHub Trophies" width="100%">
-</picture>
-
-</div>
-
-<br>
-
-## 📈 Contribution Activity
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Akashlodhi928&theme=react-dark&hide_border=true&bg_color=1a0b2e&color=ff4fd8&line=a855f7&point=ffffff" alt="Contribution activity graph" width="100%">
-
-</div>
-
-<br>
-
-## 📁 Featured Projects
-
-<div align="center">
+## <img src="assets/profile/section-stack.svg" width="28" align="center" alt=""> Technology stack
 
 <table>
-<tr>
-<td width="50%" valign="top">
-
-### 🏠 [QuickStay](https://github.com/Akashlodhi928/QuickStay)
-A full-stack **MERN** application for discovering, listing, and booking villas, farmhouses, flats, PGs, rooms, cabins, pools, and commercial spaces — with user authentication, host dashboards, and property management.
-
-`React` `Node.js` `Express` `MongoDB` `JWT`
-
-</td>
-<td width="50%" valign="top">
-
-### 🍔 [SnapCart](https://github.com/Akashlodhi928/socket-snapcart)
-A real-time **food delivery platform** with live order tracking, instant order status updates via Socket.IO, cart management, and a smooth checkout flow — built end-to-end on the MERN stack.
-
-`React` `Node.js` `Express` `MongoDB` `Socket.IO`
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 🔁 [front-to-back-snapcart](https://github.com/Akashlodhi928/front-to-back-snapcart)
-The complete **front-to-back rebuild** of SnapCart in TypeScript — a type-safe version of the food delivery system covering both client and server layers for better scalability and maintainability.
-
-`TypeScript` `React` `Node.js` `MongoDB`
-
-</td>
-<td width="50%" valign="top">
-
-### 💬 [RealTime-ChatApp](https://github.com/Akashlodhi928/RealTime-ChatApp)
-A live messaging application with instant chat rooms, typing indicators, and authenticated user sessions — powered by Socket.IO for real-time, bidirectional communication.
-
-`React` `Node.js` `Socket.IO` `MongoDB`
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 📋 [Attendance](https://github.com/Akashlodhi928/Attendance)
-A web-based attendance management system to mark, track, and manage attendance records efficiently, with a clean dashboard for quick record-keeping.
-
-`JavaScript` `React` `Node.js` `MongoDB`
-
-</td>
-<td width="50%" valign="top">
-
-<br>
-
-<sub>⭐ More projects on my <a href="https://github.com/Akashlodhi928?tab=repositories">GitHub repositories page</a></sub>
-
-</td>
-</tr>
+  <tr>
+    <td align="center"><img src="assets/profile/languages.svg" width="118" alt="JavaScript, TypeScript and Python"></td>
+    <td><strong>Languages</strong><br>JavaScript, TypeScript, Python, SQL</td>
+  </tr>
+  <tr>
+    <td align="center"><img src="assets/profile/web.svg" width="118" alt="React, Next.js and Tailwind CSS"></td>
+    <td><strong>Frontend</strong><br>React, Next.js, Tailwind CSS, Redux Toolkit, HTML, CSS</td>
+  </tr>
+  <tr>
+    <td align="center"><img src="assets/profile/server.svg" width="118" alt="Node.js, Express and Socket.IO"></td>
+    <td><strong>Backend &amp; APIs</strong><br>Node.js, Express, Socket.IO, Django REST Framework, REST APIs, JWT</td>
+  </tr>
+  <tr>
+    <td align="center"><img src="assets/profile/data.svg" width="118" alt="MongoDB, MySQL and Cloudinary"></td>
+    <td><strong>Databases &amp; media</strong><br>MongoDB, MySQL, Cloudinary, FFmpeg.wasm</td>
+  </tr>
+  <tr>
+    <td align="center"><img src="assets/profile/analysis.svg" width="118" alt="Power BI, Excel and Google Sheets"></td>
+    <td><strong>Data analytics</strong><br>Power BI, Excel, Google Sheets, Power Query, DAX</td>
+  </tr>
+  <tr>
+    <td align="center"><img src="assets/profile/tools.svg" width="118" alt="Git, VS Code and Postman"></td>
+    <td><strong>Tools &amp; deployment</strong><br>Git, GitHub, VS Code, Postman, Linux, Vercel, Render</td>
+  </tr>
 </table>
 
-</div>
-
-<br>
-
-## 🐍 Contribution Snake
-
-<div align="center">
+## <img src="assets/profile/section-activity.svg" width="28" align="center" alt=""> GitHub activity
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akashlodhi928/Akashlodhi928/output/github-contribution-grid-snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Akashlodhi928/Akashlodhi928/output/github-contribution-grid-snake.svg">
-  <img src="https://raw.githubusercontent.com/Akashlodhi928/Akashlodhi928/output/github-contribution-grid-snake.svg" alt="Contribution snake animation" width="100%">
+  <source media="(max-width: 700px)" srcset="https://raw.githubusercontent.com/Akashlodhi928/Akashlodhi928/output/activity-mobile.svg">
+  <img src="https://raw.githubusercontent.com/Akashlodhi928/Akashlodhi928/output/activity.svg" width="100%" alt="Public repositories, total contributions, current and best streaks, monthly activity, top languages and daily contribution calendar for the past year">
 </picture>
 
-*Generated daily by the `github-snake.yml` GitHub Action (Platane/snk) → pushed to the `output` branch.*
+<sub>Updated daily with <a href="https://github.com/Akashlodhi928/Akashlodhi928/actions/workflows/snake.yml">GitHub Actions</a>. Streaks cover the year shown. Language counts use the primary language of each public, non-fork repository.</sub>
 
-</div>
+<details>
+  <summary>Play the contribution snake</summary>
+  <p><img src="https://raw.githubusercontent.com/Akashlodhi928/Akashlodhi928/output/github-contribution-grid-snake.gif" width="100%" alt="Animated snake collecting active days from my GitHub calendar"></p>
+</details>
 
-<br>
+## <img src="assets/profile/section-focus.svg" width="28" align="center" alt=""> What I’m learning
 
-<div align="center">
+- **System design** · How a Next.js app can recover missed updates when a socket reconnects.
+- **Data analytics** · Using SQL and Power BI to turn attendance records into reports on working hours and check-in patterns.
 
-### 💌 Let's Connect & Build Something Great
+**My goal** is to bring full-stack development and analytics together. I want to build dashboards that help a manager spot a missed check-in today and understand staffing patterns over a month.
 
-<a href="mailto:akashlodhi928@gmail.com">
-  <img src="https://img.shields.io/badge/Say%20Hi-akashlodhi928%40gmail.com-ff4fd8?style=for-the-badge&logo=maildotru&logoColor=white" alt="Email">
-</a>
+<img src="assets/profile/divider.svg" width="100%" alt="">
 
-<sub>⭐ From [Akashlodhi928](https://github.com/Akashlodhi928) — thanks for stopping by!</sub>
+<p align="center">
+  <em>“If the rider moves, the pin should move. Nobody should have to press refresh.”</em><br>
+  <img src="assets/profile/signature.svg" width="165" alt="Akash Lodhi">
+</p>
 
-</div>
+<p align="center">
+  <a href="mailto:akashlodhi928@gmail.com">akashlodhi928@gmail.com</a>
+  &nbsp; · &nbsp;
+  <img src="https://komarev.com/ghpvc/?username=Akashlodhi928&amp;style=flat-square&amp;color=155e63&amp;label=Profile+views" align="center" alt="Profile views">
+</p>
