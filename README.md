@@ -1,17 +1,19 @@
+<p>
 <picture>
   <source media="(max-width: 700px)" srcset="assets/profile/hero-mobile.svg">
   <img src="assets/profile/hero.svg" width="100%" alt="Akash Lodhi, full-stack developer building real-time apps and data tools">
 </picture>
-
-I’m **Akash Lodhi**, a full-stack developer based in **Bhopal, India**. I build with React, Next.js and Node.js. My favourite problems involve keeping two screens in sync, whether it’s a rider and a customer or an employee and a manager.
-
-<p>
-  <a href="mailto:akashlodhi928@gmail.com"><img src="assets/profile/gmail.svg" width="23" align="center" alt=""> Email</a> &nbsp; &nbsp;
-  <a href="https://linkedin.com/in/akash-lodhi-dev"><img src="assets/profile/linkedin.svg" width="23" align="center" alt=""> LinkedIn</a> &nbsp; &nbsp;
-  <a href="https://github.com/Akashlodhi928"><img src="assets/profile/github.svg" width="23" align="center" alt=""> GitHub</a>
 </p>
 
-## <img src="assets/profile/section-projects.svg" width="28" align="center" alt=""> Selected work
+I’m **Akash Lodhi**, a full-stack developer based in **Bhopal, India**. I use React, Next.js and Node.js to keep people in sync. When a rider moves or a teammate checks in, the person waiting for that update should see it right away.
+
+<p>
+  <a href="mailto:akashlodhi928@gmail.com"><img src="assets/profile/gmail.svg" width="23" align="absmiddle" alt=""> Email</a> &nbsp; &nbsp;
+  <a href="https://linkedin.com/in/akash-lodhi-dev"><img src="assets/profile/linkedin.svg" width="23" align="absmiddle" alt=""> LinkedIn</a> &nbsp; &nbsp;
+  <a href="https://github.com/Akashlodhi928"><img src="assets/profile/github.svg" width="23" align="absmiddle" alt=""> GitHub</a>
+</p>
+
+## <img src="assets/profile/section-projects.svg" width="26" align="absmiddle" alt=""> Selected work
 
 | Project | What I built |
 | :--- | :--- |
@@ -27,36 +29,36 @@ I’m **Akash Lodhi**, a full-stack developer based in **Bhopal, India**. I buil
 
 [Browse all repositories](https://github.com/Akashlodhi928?tab=repositories) &nbsp; · &nbsp; [Portfolio source](https://github.com/Akashlodhi928/Akash-portfolio)
 
-## <img src="assets/profile/section-stack.svg" width="28" align="center" alt=""> Technology stack
+## <img src="assets/profile/section-stack.svg" width="26" align="absmiddle" alt=""> Technology stack
 
 <table>
   <tr>
-    <td align="center"><img src="assets/profile/languages.svg" width="118" alt="JavaScript, TypeScript and Python"></td>
-    <td><strong>Languages</strong><br>JavaScript, TypeScript, Python, SQL</td>
+    <td align="center" width="18%"><img src="assets/profile/languages.svg" width="118" alt="JavaScript, TypeScript and Python"></td>
+    <td width="82%"><strong>Languages</strong><br>JavaScript, TypeScript, Python, SQL</td>
   </tr>
   <tr>
-    <td align="center"><img src="assets/profile/web.svg" width="118" alt="React, Next.js and Tailwind CSS"></td>
-    <td><strong>Frontend</strong><br>React, Next.js, Tailwind CSS, Redux Toolkit, HTML, CSS</td>
+    <td align="center" width="18%"><img src="assets/profile/web.svg" width="118" alt="React, Next.js and Tailwind CSS"></td>
+    <td width="82%"><strong>Frontend</strong><br>React, Next.js, Tailwind CSS, Redux Toolkit, HTML, CSS</td>
   </tr>
   <tr>
-    <td align="center"><img src="assets/profile/server.svg" width="118" alt="Node.js, Express and Socket.IO"></td>
-    <td><strong>Backend &amp; APIs</strong><br>Node.js, Express, Socket.IO, Django REST Framework, REST APIs, JWT</td>
+    <td align="center" width="18%"><img src="assets/profile/server.svg" width="118" alt="Node.js, Express and Socket.IO"></td>
+    <td width="82%"><strong>Backend &amp; APIs</strong><br>Node.js, Express, Socket.IO, Django REST Framework, REST APIs, JWT</td>
   </tr>
   <tr>
-    <td align="center"><img src="assets/profile/data.svg" width="118" alt="MongoDB, MySQL and Cloudinary"></td>
-    <td><strong>Databases &amp; media</strong><br>MongoDB, MySQL, Cloudinary, FFmpeg.wasm</td>
+    <td align="center" width="18%"><img src="assets/profile/data.svg" width="118" alt="MongoDB, MySQL and Cloudinary"></td>
+    <td width="82%"><strong>Databases &amp; media</strong><br>MongoDB, MySQL, Cloudinary, FFmpeg.wasm</td>
   </tr>
   <tr>
-    <td align="center"><img src="assets/profile/analysis.svg" width="118" alt="Power BI, Excel and Google Sheets"></td>
-    <td><strong>Data analytics</strong><br>Power BI, Excel, Google Sheets, Power Query, DAX</td>
+    <td align="center" width="18%"><img src="assets/profile/analysis.svg" width="118" alt="Power BI, Excel and Google Sheets"></td>
+    <td width="82%"><strong>Data analytics</strong><br>Power BI, Excel, Google Sheets, Power Query, DAX</td>
   </tr>
   <tr>
-    <td align="center"><img src="assets/profile/tools.svg" width="118" alt="Git, VS Code and Postman"></td>
-    <td><strong>Tools &amp; deployment</strong><br>Git, GitHub, VS Code, Postman, Linux, Vercel, Render</td>
+    <td align="center" width="18%"><img src="assets/profile/tools.svg" width="118" alt="Git, VS Code and Postman"></td>
+    <td width="82%"><strong>Tools &amp; deployment</strong><br>Git, GitHub, VS Code, Postman, Linux, Vercel, Render</td>
   </tr>
 </table>
 
-## <img src="assets/profile/section-activity.svg" width="28" align="center" alt=""> GitHub activity
+## <img src="assets/profile/section-activity.svg" width="26" align="absmiddle" alt=""> GitHub activity
 
 <picture>
   <source media="(max-width: 700px)" srcset="https://raw.githubusercontent.com/Akashlodhi928/Akashlodhi928/output/activity-mobile.svg">
@@ -70,7 +72,7 @@ I’m **Akash Lodhi**, a full-stack developer based in **Bhopal, India**. I buil
   <p><img src="https://raw.githubusercontent.com/Akashlodhi928/Akashlodhi928/output/github-contribution-grid-snake.gif" width="100%" alt="Animated snake collecting active days from my GitHub calendar"></p>
 </details>
 
-## <img src="assets/profile/section-focus.svg" width="28" align="center" alt=""> What I’m learning
+## <img src="assets/profile/section-focus.svg" width="26" align="absmiddle" alt=""> What I’m learning
 
 - **System design** · How a Next.js app can recover missed updates when a socket reconnects.
 - **Data analytics** · Using SQL and Power BI to turn attendance records into reports on working hours and check-in patterns.
@@ -87,5 +89,5 @@ I’m **Akash Lodhi**, a full-stack developer based in **Bhopal, India**. I buil
 <p align="center">
   <a href="mailto:akashlodhi928@gmail.com">akashlodhi928@gmail.com</a>
   &nbsp; · &nbsp;
-  <img src="https://komarev.com/ghpvc/?username=Akashlodhi928&amp;style=flat-square&amp;color=155e63&amp;label=Profile+views" align="center" alt="Profile views">
+  <img src="https://komarev.com/ghpvc/?username=Akashlodhi928&amp;style=flat-square&amp;color=155e63&amp;label=Profile+views" align="absmiddle" alt="Profile views">
 </p>

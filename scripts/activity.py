@@ -63,7 +63,7 @@ def render(days, repos, compact=False):
 
     ink, muted, mint, orange = "#f6f4e9", "#adbfcb", "#6ae1c7", "#ffae73"
     colors = ["#213749", "#39796f", "#48aa98", mint, orange]
-    width, height = (624, 900) if compact else (1120, 560)
+    width, height = (624, 950) if compact else (1120, 608)
     right = width - 44
     out = [f'<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}" '
            f'viewBox="0 0 {width} {height}" role="img">',
@@ -98,10 +98,10 @@ def render(days, repos, compact=False):
     maximum = max(1, max(monthly.values()))
     for index, (month, count) in enumerate(monthly.items()):
         x = round(44 + (index + 0.5) * step)
-        height = max(4, round(73 * count / maximum))
-        rect(x - 13, 297 + dy - height, 26, height, mint if count else colors[1], 3)
+        bar_height = max(4, round(73 * count / maximum))
+        rect(x - 13, 297 + dy - bar_height, 26, bar_height, mint if count else colors[1], 3)
         if count:
-            label(x, 288 + dy - height, count, 19, ink, 600, "middle")
+            label(x, 288 + dy - bar_height, count, 19, ink, 600, "middle")
         label(x, 324 + dy, month.strftime("%b"), 17, muted, 400, "middle")
 
     left = 44 if compact else 695
@@ -137,6 +137,13 @@ def render(days, repos, compact=False):
     for color, path in zip(colors, cells):
         if path:
             out.append(f'<path fill="{color}" d="{"".join(path)}"/>')
+    peak = max(days, key=days.get)
+    if days[peak]:
+        label(44, height - 31, f"Peak  ·  {peak:%d %b}  ·  {days[peak]:,} contributions", 20, orange, 600)
+    label(right - 196, height - 31, "Less", 17)
+    for i, color in enumerate(colors):
+        rect(right - 148 + i * 20, height - 45, 15, 15, color, 3)
+    label(right, height - 31, "More", 17, muted, 400, "end")
     out.append("</g></svg>")
     return "\n".join(out)
 
