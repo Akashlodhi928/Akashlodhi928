@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="608" viewBox="0 0 1120 608" role="img">
+<title>75 contributions from 2025-12-28 to 2027-01-02. 8 public repositories. Streaks in days, current 0, best 2.</title>
+<rect width="1120" height="608" rx="24" fill="#101b39"/>
+<style>@media (prefers-reduced-motion: no-preference) {.bar {animation: rise 1s ease-out both; transform-box: fill-box; transform-origin: center bottom}@keyframes rise {from {transform: scaleY(.05)}to {transform: scaleY(1)}}.peak {animation: pulse 3s ease-out infinite; transform-box: fill-box; transform-origin:center}@keyframes pulse {0% {opacity:.95; transform:scale(1)} 80%,100% {opacity:0; transform:scale(2.1)}}}</style>
+<g font-family="Arial,Helvetica,sans-serif">
+<text x="44" y="72" font-size="53" font-weight="700" text-anchor="start" fill="#fff6e5">8</text>
+<text x="44" y="107" font-size="23" font-weight="400" text-anchor="start" fill="#b7cbe3">Public repos</text>
+<text x="308" y="72" font-size="53" font-weight="700" text-anchor="start" fill="#62e8d3">75</text>
+<text x="308" y="107" font-size="23" font-weight="400" text-anchor="start" fill="#b7cbe3">Contributions</text>
+<rect x="271" y="36" width="2" height="75" rx="0" fill="#223555"/>
+<text x="572" y="72" font-size="53" font-weight="700" text-anchor="start" fill="#fff6e5">0</text>
+<text x="612" y="70" font-size="22" font-weight="400" text-anchor="start" fill="#b7cbe3">days</text>
+<text x="572" y="107" font-size="23" font-weight="400" text-anchor="start" fill="#b7cbe3">Current streak</text>
+<rect x="535" y="36" width="2" height="75" rx="0" fill="#223555"/>
+<text x="836" y="72" font-size="53" font-weight="700" text-anchor="start" fill="#fff6e5">2</text>
+<text x="876" y="70" font-size="22" font-weight="400" text-anchor="start" fill="#b7cbe3">days</text>
+<text x="836" y="107" font-size="23" font-weight="400" text-anchor="start" fill="#b7cbe3">Best streak</text>
+<rect x="799" y="36" width="2" height="75" rx="0" fill="#223555"/>
+<rect x="44" y="135" width="1032" height="2" rx="0" fill="#223555"/>
+<text x="44" y="179" font-size="24" font-weight="700" text-anchor="start" fill="#fff6e5">Monthly contributions</text>
+<rect class="bar" x="52" y="293" width="26" height="4" rx="3" fill="#39796f"/>
+<text x="65" y="324" font-size="17" font-weight="400" text-anchor="middle" fill="#b7cbe3">Dec</text>
+<rect class="bar" x="95" y="293" width="26" height="4" rx="3" fill="#39796f"/>
+<text x="108" y="324" font-size="17" font-weight="400" text-anchor="middle" fill="#b7cbe3">Jan</text>
+<rect class="bar" x="138" y="293" width="26" height="4" rx="3" fill="#62e8d3"/>
+<text x="151" y="284" font-size="19" font-weight="600" text-anchor="middle" fill="#fff6e5">2</text>
+<text x="151" y="324" font-size="17" font-weight="400" text-anchor="middle" fill="#b7cbe3">Feb</text>
+<rect class="bar" x="181" y="284" width="26" height="13" rx="3" fill="#62e8d3"/>
+<text x="194" y="275" font-size="19" font-weight="600" text-anchor="middle" fill="#fff6e5">9</text>
+<text x="194" y="324" font-size="17" font-weight="400" text-anchor="middle" fill="#b7cbe3">Mar</text>
+<rect class="bar" x="223" y="293" width="26" height="4" rx="3" fill="#39796f"/>
+<text x="236" y="324" font-size="17" font-weight="400" text-anchor="middle" fill="#b7cbe3">Apr</text>
+<rect class="bar" x="266" y="293" width="26" height="4" rx="3" fill="#62e8d3"/>
+<text x="279" y="284" font-size="19" font-weight="600" text-anchor="middle" fill="#fff6e5">1</text>
+<text x="279" y="324" font-size="17" font-weight="400" text-anchor="middle" fill="#b7cbe3">May</text>
+<rect class="bar" x="309" y="293" width="26" height="4" rx="3" fill="#39796f"/>
+<text x="322" y="324" font-size="17" font-weight="400" text-anchor="middle" fill="#b7cbe3">Jun</text>
+<rect class="bar" x="351" y="224" width="26" height="73" rx="3" fill="#62e8d3"/>
+<text x="364" y="215" font-size="19" font-weight="600" text-anchor="middle" fill="#fff6e5">49</text>
+<text x="364" y="324" font-size="17" font-weight="400" text-anchor="middle" fill="#b7cbe3">Jul</text>
+<rect class="bar" x="394" y="287" width="26" height="10" rx="3" fill="#62e8d3"/>
+<text x="407" y="278" font-size="19" font-weight="600" text-anchor="middle" fill="#fff6e5">7</text>
+<text x="407" y="324" font-size="17" font-weight="400" text-anchor="middle" fill="#b7cbe3">Aug</text>
+<rect class="bar" x="437" y="293" width="26" height="4" rx="3" fill="#39796f"/>
+<text x="450" y="324" font-size="17" font-weight="400" text-anchor="middle" fill="#b7cbe3">Sep</text>
+<rect class="bar" x="479" y="293" width="26" height="4" rx="3" fill="#39796f"/>
+<text x="492" y="324" font-size="17" font-weight="400" text-anchor="middle" fill="#b7cbe3">Oct</text>
+<rect class="bar" x="522" y="293" width="26" height="4" rx="3" fill="#39796f"/>
+<text x="535" y="324" font-size="17" font-weight="400" text-anchor="middle" fill="#b7cbe3">Nov</text>
+<rect class="bar" x="565" y="287" width="26" height="10" rx="3" fill="#62e8d3"/>
+<text x="578" y="278" font-size="19" font-weight="600" text-anchor="middle" fill="#fff6e5">7</text>
+<text x="578" y="324" font-size="17" font-weight="400" text-anchor="middle" fill="#b7cbe3">Dec</text>
+<rect class="bar" x="608" y="293" width="26" height="4" rx="3" fill="#39796f"/>
+<text x="621" y="324" font-size="17" font-weight="400" text-anchor="middle" fill="#b7cbe3">Jan</text>
+<text x="695" y="179" font-size="24" font-weight="700" text-anchor="start" fill="#fff6e5">Top languages</text>
+<text x="1076" y="179" font-size="19" font-weight="400" text-anchor="end" fill="#b7cbe3">by repo</text>
+<text x="695" y="218" font-size="20" font-weight="400" text-anchor="start" fill="#fff6e5">JavaScript</text>
+<text x="1076" y="218" font-size="20" font-weight="600" text-anchor="end" fill="#fff6e5">5</text>
+<rect x="695" y="227" width="381" height="8" rx="4" fill="#223555"/>
+<rect x="695" y="227" width="272" height="8" rx="4" fill="#ffb473"/>
+<text x="695" y="264" font-size="20" font-weight="400" text-anchor="start" fill="#fff6e5">TypeScript</text>
+<text x="1076" y="264" font-size="20" font-weight="600" text-anchor="end" fill="#fff6e5">1</text>
+<rect x="695" y="273" width="381" height="8" rx="4" fill="#223555"/>
+<rect x="695" y="273" width="54" height="8" rx="4" fill="#62e8d3"/>
+<text x="695" y="310" font-size="20" font-weight="400" text-anchor="start" fill="#fff6e5">Python</text>
+<text x="1076" y="310" font-size="20" font-weight="600" text-anchor="end" fill="#fff6e5">1</text>
+<rect x="695" y="319" width="381" height="8" rx="4" fill="#223555"/>
+<rect x="695" y="319" width="54" height="8" rx="4" fill="#a897ff"/>
+<rect x="44" y="350" width="1032" height="2" rx="0" fill="#223555"/>
+<text x="44" y="391" font-size="24" font-weight="700" text-anchor="start" fill="#fff6e5">Daily activity</text>
+<text x="1076" y="391" font-size="21" font-weight="400" text-anchor="end" fill="#b7cbe3">28 Dec 2025 – 02 Jan 2027</text>
+<text x="44" y="444" font-size="17" font-weight="400" text-anchor="start" fill="#b7cbe3">Mon</text>
+<text x="44" y="478" font-size="17" font-weight="400" text-anchor="start" fill="#b7cbe3">Wed</text>
+<text x="44" y="512" font-size="17" font-weight="400" text-anchor="start" fill="#b7cbe3">Fri</text>
+<path fill="#223555" d="M123 414h14v14h-14zM123 431h14v14h-14zM123 448h14v14h-14zM123 465h14v14h-14zM123 482h14v14h-14zM123 499h14v14h-14zM123 516h14v14h-14zM141 414h14v14h-14zM141 431h14v14h-14zM141 448h14v14h-14zM141 465h14v14h-14zM141 482h14v14h-14zM141 499h14v14h-14zM141 516h14v14h-14zM159 414h14v14h-14zM159 431h14v14h-14zM159 448h14v14h-14zM159 465h14v14h-14zM159 482h14v14h-14zM159 499h14v14h-14zM159 516h14v14h-14zM177 414h14v14h-14zM177 431h14v14h-14zM177 448h14v14h-14zM177 465h14v14h-14zM177 482h14v14h-14zM177 499h14v14h-14zM177 516h14v14h-14zM195 414h14v14h-14zM195 431h14v14h-14zM195 448h14v14h-14zM195 465h14v14h-14zM195 482h14v14h-14zM195 499h14v14h-14zM195 516h14v14h-14zM213 414h14v14h-14zM213 431h14v14h-14zM213 465h14v14h-14zM213 482h14v14h-14zM213 499h14v14h-14zM213 516h14v14h-14zM231 414h14v14h-14zM231 431h14v14h-14zM231 448h14v14h-14zM231 465h14v14h-14zM231 482h14v14h-14zM231 499h14v14h-14zM231 516h14v14h-14zM249 414h14v14h-14zM249 431h14v14h-14zM249 448h14v14h-14zM249 465h14v14h-14zM249 482h14v14h-14zM249 499h14v14h-14zM249 516h14v14h-14zM267 414h14v14h-14zM267 448h14v14h-14zM267 465h14v14h-14zM267 482h14v14h-14zM267 499h14v14h-14zM267 516h14v14h-14zM285 414h14v14h-14zM285 431h14v14h-14zM285 448h14v14h-14zM285 465h14v14h-14zM285 482h14v14h-14zM285 499h14v14h-14zM285 516h14v14h-14zM303 414h14v14h-14zM303 431h14v14h-14zM303 448h14v14h-14zM303 465h14v14h-14zM303 482h14v14h-14zM303 499h14v14h-14zM303 516h14v14h-14zM321 414h14v14h-14zM321 431h14v14h-14zM321 448h14v14h-14zM321 465h14v14h-14zM321 482h14v14h-14zM321 499h14v14h-14zM321 516h14v14h-14zM339 414h14v14h-14zM339 448h14v14h-14zM339 465h14v14h-14zM339 482h14v14h-14zM339 499h14v14h-14zM339 516h14v14h-14zM357 414h14v14h-14zM357 431h14v14h-14zM357 448h14v14h-14zM357 465h14v14h-14zM357 482h14v14h-14zM357 499h14v14h-14zM357 516h14v14h-14zM375 414h14v14h-14zM375 431h14v14h-14zM375 448h14v14h-14zM375 465h14v14h-14zM375 482h14v14h-14zM375 499h14v14h-14zM375 516h14v14h-14zM393 414h14v14h-14zM393 431h14v14h-14zM393 448h14v14h-14zM393 465h14v14h-14zM393 482h14v14h-14zM393 499h14v14h-14zM393 516h14v14h-14zM411 414h14v14h-14zM411 431h14v14h-14zM411 448h14v14h-14zM411 465h14v14h-14zM411 482h14v14h-14zM411 499h14v14h-14zM411 516h14v14h-14zM429 414h14v14h-14zM429 431h14v14h-14zM429 448h14v14h-14zM429 465h14v14h-14zM429 482h14v14h-14zM429 499h14v14h-14zM429 516h14v14h-14zM447 414h14v14h-14zM447 431h14v14h-14zM447 448h14v14h-14zM447 465h14v14h-14zM447 482h14v14h-14zM447 499h14v14h-14zM447 516h14v14h-14zM465 414h14v14h-14zM465 431h14v14h-14zM465 448h14v14h-14zM465 465h14v14h-14zM465 482h14v14h-14zM465 499h14v14h-14zM465 516h14v14h-14zM483 414h14v14h-14zM483 431h14v14h-14zM483 448h14v14h-14zM483 465h14v14h-14zM483 482h14v14h-14zM483 499h14v14h-14zM483 516h14v14h-14zM501 414h14v14h-14zM501 431h14v14h-14zM501 448h14v14h-14zM501 465h14v14h-14zM501 482h14v14h-14zM501 516h14v14h-14zM519 414h14v14h-14zM519 431h14v14h-14zM519 448h14v14h-14zM519 465h14v14h-14zM519 482h14v14h-14zM519 499h14v14h-14zM519 516h14v14h-14zM537 414h14v14h-14zM537 431h14v14h-14zM537 448h14v14h-14zM537 465h14v14h-14zM537 482h14v14h-14zM537 499h14v14h-14zM537 516h14v14h-14zM555 414h14v14h-14zM555 431h14v14h-14zM555 448h14v14h-14zM555 465h14v14h-14zM555 482h14v14h-14zM555 499h14v14h-14zM555 516h14v14h-14zM573 414h14v14h-14zM573 431h14v14h-14zM573 448h14v14h-14zM573 465h14v14h-14zM573 482h14v14h-14zM573 499h14v14h-14zM573 516h14v14h-14zM591 414h14v14h-14zM591 431h14v14h-14zM591 448h14v14h-14zM591 465h14v14h-14zM591 482h14v14h-14zM591 499h14v14h-14zM591 516h14v14h-14zM608 414h14v14h-14zM608 431h14v14h-14zM608 448h14v14h-14zM608 465h14v14h-14zM608 482h14v14h-14zM608 499h14v14h-14zM608 516h14v14h-14zM626 414h14v14h-14zM626 431h14v14h-14zM626 448h14v14h-14zM626 465h14v14h-14zM626 482h14v14h-14zM626 499h14v14h-14zM626 516h14v14h-14zM644 414h14v14h-14zM644 465h14v14h-14zM644 482h14v14h-14zM644 499h14v14h-14zM644 516h14v14h-14zM662 414h14v14h-14zM662 431h14v14h-14zM662 448h14v14h-14zM662 499h14v14h-14zM662 516h14v14h-14zM680 414h14v14h-14zM680 448h14v14h-14zM680 482h14v14h-14zM680 499h14v14h-14zM680 516h14v14h-14zM698 414h14v14h-14zM698 431h14v14h-14zM698 448h14v14h-14zM698 465h14v14h-14zM698 482h14v14h-14zM698 499h14v14h-14zM698 516h14v14h-14zM716 414h14v14h-14zM716 431h14v14h-14zM716 448h14v14h-14zM716 465h14v14h-14zM716 482h14v14h-14zM716 499h14v14h-14zM716 516h14v14h-14zM734 414h14v14h-14zM734 431h14v14h-14zM734 448h14v14h-14zM734 465h14v14h-14zM734 482h14v14h-14zM734 499h14v14h-14zM734 516h14v14h-14zM752 414h14v14h-14zM752 431h14v14h-14zM752 448h14v14h-14zM752 465h14v14h-14zM752 482h14v14h-14zM752 499h14v14h-14zM752 516h14v14h-14zM770 414h14v14h-14zM770 431h14v14h-14zM770 448h14v14h-14zM770 465h14v14h-14zM770 482h14v14h-14zM770 499h14v14h-14zM770 516h14v14h-14zM788 414h14v14h-14zM788 431h14v14h-14zM788 448h14v14h-14zM788 465h14v14h-14zM788 482h14v14h-14zM788 499h14v14h-14zM788 516h14v14h-14zM806 414h14v14h-14zM806 431h14v14h-14zM806 448h14v14h-14zM806 465h14v14h-14zM806 482h14v14h-14zM806 499h14v14h-14zM806 516h14v14h-14zM824 414h14v14h-14zM824 431h14v14h-14zM824 448h14v14h-14zM824 465h14v14h-14zM824 482h14v14h-14zM824 499h14v14h-14zM824 516h14v14h-14zM842 414h14v14h-14zM842 431h14v14h-14zM842 448h14v14h-14zM842 465h14v14h-14zM842 482h14v14h-14zM842 499h14v14h-14zM842 516h14v14h-14zM860 414h14v14h-14zM860 431h14v14h-14zM860 448h14v14h-14zM860 465h14v14h-14zM860 482h14v14h-14zM860 499h14v14h-14zM860 516h14v14h-14zM878 414h14v14h-14zM878 431h14v14h-14zM878 448h14v14h-14zM878 465h14v14h-14zM878 482h14v14h-14zM878 499h14v14h-14zM878 516h14v14h-14zM896 414h14v14h-14zM896 431h14v14h-14zM896 448h14v14h-14zM896 465h14v14h-14zM896 482h14v14h-14zM896 499h14v14h-14zM896 516h14v14h-14zM914 414h14v14h-14zM914 431h14v14h-14zM914 448h14v14h-14zM914 465h14v14h-14zM914 482h14v14h-14zM914 499h14v14h-14zM914 516h14v14h-14zM932 414h14v14h-14zM932 431h14v14h-14zM932 448h14v14h-14zM932 465h14v14h-14zM932 482h14v14h-14zM932 499h14v14h-14zM932 516h14v14h-14zM950 414h14v14h-14zM950 431h14v14h-14zM950 448h14v14h-14zM950 465h14v14h-14zM950 482h14v14h-14zM950 499h14v14h-14zM950 516h14v14h-14zM968 414h14v14h-14zM968 431h14v14h-14zM968 448h14v14h-14zM968 465h14v14h-14zM968 482h14v14h-14zM968 499h14v14h-14zM968 516h14v14h-14zM986 414h14v14h-14zM986 431h14v14h-14zM986 448h14v14h-14zM986 465h14v14h-14zM986 482h14v14h-14zM986 499h14v14h-14zM986 516h14v14h-14zM1004 414h14v14h-14zM1004 431h14v14h-14zM1004 448h14v14h-14zM1004 465h14v14h-14zM1004 482h14v14h-14zM1004 499h14v14h-14zM1004 516h14v14h-14zM1022 414h14v14h-14zM1022 431h14v14h-14zM1022 448h14v14h-14zM1022 465h14v14h-14zM1022 482h14v14h-14zM1022 499h14v14h-14zM1022 516h14v14h-14zM1040 414h14v14h-14zM1040 431h14v14h-14zM1040 448h14v14h-14zM1040 465h14v14h-14zM1040 482h14v14h-14zM1040 499h14v14h-14zM1040 516h14v14h-14zM1058 414h14v14h-14zM1058 448h14v14h-14zM1058 465h14v14h-14zM1058 482h14v14h-14zM1058 499h14v14h-14zM1058 516h14v14h-14z"/>
+<path fill="#39796f" d="M213 448h14v14h-14zM267 431h14v14h-14zM501 499h14v14h-14zM644 431h14v14h-14zM680 465h14v14h-14z"/>
+<path fill="#48aa98" d="M644 448h14v14h-14z"/>
+<path fill="#62e8d3" d="M339 431h14v14h-14zM680 431h14v14h-14zM1058 431h14v14h-14z"/>
+<path fill="#ffb473" d="M662 465h14v14h-14zM662 482h14v14h-14z"/>
+<circle class="peak" cx="669.0" cy="489" r="8" fill="none" stroke="#ffb473" stroke-width="2"/>
+<text x="44" y="577" font-size="20" font-weight="600" text-anchor="start" fill="#ffb473">Peak  ·  30 Jul  ·  31 contributions</text>
+<text x="880" y="577" font-size="17" font-weight="400" text-anchor="start" fill="#b7cbe3">Less</text>
+<rect x="928" y="563" width="15" height="15" rx="3" fill="#223555"/>
+<rect x="948" y="563" width="15" height="15" rx="3" fill="#39796f"/>
+<rect x="968" y="563" width="15" height="15" rx="3" fill="#48aa98"/>
+<rect x="988" y="563" width="15" height="15" rx="3" fill="#62e8d3"/>
+<rect x="1008" y="563" width="15" height="15" rx="3" fill="#ffb473"/>
+<text x="1076" y="577" font-size="17" font-weight="400" text-anchor="end" fill="#b7cbe3">More</text>
+</g></svg>
